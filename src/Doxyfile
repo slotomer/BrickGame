@@ -1,0 +1,74 @@
+# --- ИНФОРМАЦИЯ О ПРОЕКТЕ ---
+PROJECT_NAME           = "BrickGame v2.0"
+PROJECT_NUMBER         = "2.0"
+PROJECT_BRIEF          = "Реализация игр Змейка (C++) и Тетрис (C) с GUI и CLI интерфейсами"
+OUTPUT_DIRECTORY       = docs
+OUTPUT_LANGUAGE        = Russian
+CREATE_SUBDIRS         = NO
+
+# --- ВХОДНЫЕ ДАННЫЕ ---
+INPUT                  = main.md brick_game/ gui/
+USE_MDFILE_AS_MAINPAGE = main.md
+RECURSIVE              = YES
+FILE_PATTERNS          = *.c *.cpp *.h *.hpp *.md
+# Исключаем папку сборки, тесты и сгенерированные файлы Qt, чтобы не мусорить
+EXCLUDE                = build/ tests/ gui_moc.cpp gui_moc.o
+INPUT_ENCODING         = UTF-8
+
+# --- ОПТИМИЗАЦИЯ ПОД C++ (КРИТИЧНО) ---
+OPTIMIZE_OUTPUT_FOR_C  = NO
+OPTIMIZE_OUTPUT_JAVA   = NO
+BUILTIN_STL_SUPPORT    = YES
+# Если включено, скрывает структуру за typedef (удобно для Си)
+TYPEDEF_HIDES_STRUCT   = YES
+# Разделять методы по пространствам имен и классам
+EXTRACT_ALL            = YES
+EXTRACT_PRIVATE        = YES
+EXTRACT_STATIC         = YES
+EXTRACT_LOCAL_CLASSES  = YES
+
+# --- ВНЕШНИЙ ВИД И НАВИГАЦИЯ ---
+# Генерировать дерево навигации слева (как в современных С++ библиотеках)
+GENERATE_TREEVIEW      = YES
+# Алфавитный указатель классов
+ALPHABETICAL_INDEX     = YES
+COLS_IN_ALPHA_INDEX    = 5
+
+# --- ГРАФИКА И ДИАГРАММЫ (GRAPHVIZ) ---
+HAVE_DOT               = YES
+# Использовать SVG для идеальной четкости и масштабирования
+DOT_IMAGE_FORMAT       = svg
+INTERACTIVE_SVG        = YES
+DOT_TRANSPARENT        = YES
+
+# Настройки UML стиля
+UML_LOOK               = YES
+TEMPLATE_RELATIONS     = YES
+# Граф включения файлов
+INCLUDE_GRAPH          = YES
+INCLUDED_BY_GRAPH      = YES
+
+# ГРАФЫ ВЫЗОВОВ (Показывают логику функций)
+CALL_GRAPH             = YES
+CALLER_GRAPH           = YES
+
+# Настройки DOT
+DOT_MULTI_TARGETS      = YES
+DOT_GRAPH_MAX_NODES    = 100
+MAX_DOT_GRAPH_DEPTH    = 10
+
+# --- ГЕНЕРАЦИЯ ВЫВОДА ---
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_RTF           = NO
+GENERATE_MAN           = NO
+GENERATE_XML           = NO
+
+# Стили для Markdown
+MARKDOWN_SUPPORT       = YES
+AUTOLINK_SUPPORT       = YES
+
+# --- ПОИСК ---
+# Включает удобную строку поиска в документации
+SEARCHENGINE           = YES
+SERVER_BASED_SEARCH    = NO
